@@ -1,0 +1,1 @@
+You can find all the documentation of this project on this link : [Games Gallery documentation](https://docs-games-gallery.alexis-gousseau.com/).
